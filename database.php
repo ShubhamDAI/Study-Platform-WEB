@@ -3,7 +3,7 @@
 
 $host = "sql108.byethost5.com";
 $username = "b5_43626885";
-$password = "YOURPASSWORD";
+$password = "PASSWORDISHIDDEN"; 
 $database = "b5_43626885_CodeHive";
 
 $conn = new mysqli($host, $username, $password, $database);
